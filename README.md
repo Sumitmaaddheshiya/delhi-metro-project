@@ -56,6 +56,3 @@ The goal is to clean inconsistent station names, map stations to their correct m
 - Ticket Type Share (Pie chart)  
 
 ---
-
-## 📁 Project Structure
-
